@@ -1,0 +1,3 @@
+JUPITER
+curl -LsSf https://astral.sh/uv/install.sh | sh // installation
+uv run --with jupyter jupyter lab // run 
